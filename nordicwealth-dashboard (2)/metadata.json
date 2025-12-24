@@ -1,0 +1,5 @@
+{
+  "name": "NordicWealth Dashboard",
+  "description": "A premium investment dashboard for Canadian investors (TFSA/RRSP/Crypto) featuring performance tracking, asset allocation, and risk metrics.",
+  "requestFramePermissions": []
+}
